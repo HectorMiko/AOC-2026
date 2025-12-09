@@ -1,0 +1,19 @@
+{
+  "name": "aoc-2024",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "@typescript/native-preview": "^7.0.0-dev.20251209.1",
+    "tsx": "^4.19.2"
+  }
+}
